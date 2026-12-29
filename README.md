@@ -1,0 +1,1 @@
+# suyashmali7577-ops-6T-SRAM-SNM-Monte-Carlo-ngspice-SKY130
