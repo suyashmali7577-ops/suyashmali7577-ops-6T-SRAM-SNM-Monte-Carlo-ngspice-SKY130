@@ -1,0 +1,186 @@
+{
+  "pdk_mismatch_mV_um": {
+    "nmos": 3.356,
+    "pmos": 7.356
+  },
+  "sigma_vth_mV": {
+    "PU": 29.31,
+    "PD": 9.45,
+    "AX": 13.37
+  },
+  "sizes_um": {
+    "PU": 0.42,
+    "PD": 0.84,
+    "AX": 0.42
+  },
+  "nominal_1p8V_mV": {
+    "HOLD (WL = 0)": 707.1,
+    "READ (WL = BL = VDD)": 416.4
+  },
+  "main_mc_read_1p8V": {
+    "n": 1000,
+    "mean_mV": 410.74490365118595,
+    "std_mV": 5.417240617911355,
+    "min_mV": 392.66584152350777,
+    "skew": -0.4502320563569163,
+    "mu_over_sigma": 75.82179427162879,
+    "fails": 0,
+    "p_fail_gauss": 0.0
+  },
+  "vdd_sweep": [
+    {
+      "n": 200,
+      "mean_mV": 137.324,
+      "std_mV": 6.742,
+      "min_mV": 112.928,
+      "skew": -0.874,
+      "mu_over_sigma": 20.368,
+      "fails": 0,
+      "p_fail_gauss": 0.0,
+      "vdd": 0.5,
+      "nominal_mV": 144.88,
+      "hold_nominal_mV": 156.241
+    },
+    {
+      "n": 200,
+      "mean_mV": 170.243,
+      "std_mV": 6.324,
+      "min_mV": 148.858,
+      "skew": -0.647,
+      "mu_over_sigma": 26.921,
+      "fails": 0,
+      "p_fail_gauss": 0.0,
+      "vdd": 0.6,
+      "nominal_mV": 177.468,
+      "hold_nominal_mV": 211.781
+    },
+    {
+      "n": 200,
+      "mean_mV": 191.654,
+      "std_mV": 7.17,
+      "min_mV": 169.891,
+      "skew": -0.357,
+      "mu_over_sigma": 26.73,
+      "fails": 0,
+      "p_fail_gauss": 0.0,
+      "vdd": 0.7,
+      "nominal_mV": 198.513,
+      "hold_nominal_mV": 269.309
+    },
+    {
+      "n": 200,
+      "mean_mV": 208.228,
+      "std_mV": 7.379,
+      "min_mV": 186.403,
+      "skew": -0.266,
+      "mu_over_sigma": 28.22,
+      "fails": 0,
+      "p_fail_gauss": 0.0,
+      "vdd": 0.8,
+      "nominal_mV": 215.001,
+      "hold_nominal_mV": 327.093
+    },
+    {
+      "n": 200,
+      "mean_mV": 241.632,
+      "std_mV": 7.19,
+      "min_mV": 220.232,
+      "skew": -0.255,
+      "mu_over_sigma": 33.608,
+      "fails": 0,
+      "p_fail_gauss": 0.0,
+      "vdd": 1.0,
+      "nominal_mV": 248.241,
+      "hold_nominal_mV": 434.277
+    },
+    {
+      "n": 200,
+      "mean_mV": 285.081,
+      "std_mV": 6.777,
+      "min_mV": 264.594,
+      "skew": -0.277,
+      "mu_over_sigma": 42.065,
+      "fails": 0,
+      "p_fail_gauss": 0.0,
+      "vdd": 1.2,
+      "nominal_mV": 291.471,
+      "hold_nominal_mV": 523.645
+    },
+    {
+      "n": 200,
+      "mean_mV": 355.959,
+      "std_mV": 5.806,
+      "min_mV": 336.495,
+      "skew": -0.346,
+      "mu_over_sigma": 61.313,
+      "fails": 0,
+      "p_fail_gauss": 0.0,
+      "vdd": 1.5,
+      "nominal_mV": 362.168,
+      "hold_nominal_mV": 630.858
+    },
+    {
+      "n": 200,
+      "mean_mV": 410.375,
+      "std_mV": 5.22,
+      "min_mV": 391.572,
+      "skew": -0.425,
+      "mu_over_sigma": 78.62,
+      "fails": 0,
+      "p_fail_gauss": 0.0,
+      "vdd": 1.8,
+      "nominal_mV": 416.446,
+      "hold_nominal_mV": 707.092
+    }
+  ],
+  "cell_ratio": [
+    {
+      "beta": 1.0,
+      "area_rel": 0.75,
+      "nominal_cmp_mV": 306.703,
+      "mean_mV": 299.091,
+      "std_mV": 7.132,
+      "mu_over_sigma": 41.935,
+      "fails": 0,
+      "n": 200
+    },
+    {
+      "beta": 1.5,
+      "area_rel": 0.875,
+      "nominal_cmp_mV": 374.867,
+      "mean_mV": 368.658,
+      "std_mV": 5.742,
+      "mu_over_sigma": 64.208,
+      "fails": 0,
+      "n": 200
+    },
+    {
+      "beta": 2.0,
+      "area_rel": 1.0,
+      "nominal_cmp_mV": 416.446,
+      "mean_mV": 410.858,
+      "std_mV": 5.05,
+      "mu_over_sigma": 81.357,
+      "fails": 0,
+      "n": 200
+    }
+  ],
+  "mismatch_multiplier_at_target": {
+    "0.6": 4.393498465942542,
+    "1.0": 6.209228464525128,
+    "1.8": null
+  },
+  "target_mu_over_sigma": 4.5,
+  "worst_corner": {
+    "corner": "sf",
+    "vdd": 1.62,
+    "temp": 125,
+    "snm_mV": 263.80660237186356
+  },
+  "n": {
+    "main": 1000,
+    "sweep": 200,
+    "severity": 150
+  },
+  "fast_mode": false
+}
