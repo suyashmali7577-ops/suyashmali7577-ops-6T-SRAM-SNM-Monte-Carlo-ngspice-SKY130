@@ -40,7 +40,7 @@ Cell ratio beta = W(PD) / W(AX) = 2. Read condition: WL = BL = VDD. Hold conditi
 | Hold | 707 mV |
 | Read | 416 mV |
 
-![Butterfly curves](outputs/01_butterfly_hold_vs_read.png)
+![Butterfly curves](outputs/01_butterfly_hold_vs_read)
 
 ### Monte Carlo, read SNM at 1.8 V (1,000 samples)
 Mean 410.7 mV, sigma 5.4 mV, minimum 392.7 mV, skewness -0.45, mu/sigma = 75.8, **0 failures out of 1,000**. The distribution is slightly skewed because the SNM is the minimum of two eyes, so a Gaussian tail extrapolation is not quoted at this margin.
