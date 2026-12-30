@@ -40,12 +40,12 @@ Cell ratio beta = W(PD) / W(AX) = 2. Read condition: WL = BL = VDD. Hold conditi
 | Hold | 707 mV |
 | Read | 416 mV |
 
-![Butterfly curves](outputs/01_butterfly_hold_vs_read)
+![Butterfly curves](01_butterfly_hold_vs_read.png)
 
 ### Monte Carlo, read SNM at 1.8 V (1,000 samples)
 Mean 410.7 mV, sigma 5.4 mV, minimum 392.7 mV, skewness -0.45, mu/sigma = 75.8, **0 failures out of 1,000**. The distribution is slightly skewed because the SNM is the minimum of two eyes, so a Gaussian tail extrapolation is not quoted at this margin.
 
-![SNM histogram](outputs/02_snm_histogram)
+![SNM histogram](02_snm_histogram.png)
 
 ### Supply sweep (200 samples per point, PDK mismatch)
 
@@ -62,7 +62,7 @@ Mean 410.7 mV, sigma 5.4 mV, minimum 392.7 mV, skewness -0.45, mu/sigma = 75.8, 
 
 With the PDK's Vth mismatch, the read margin stays at mu/sigma of 20 or more down to 0.5 V, so **read SNM mismatch is not the limiter of minimum supply in this model**. Hold SNM is larger than read SNM at every supply tested (in the notebook output).
 
-![VDD sweep](outputs/04_vdd_sweep.png.png)
+![VDD sweep](04_vdd_sweep.png)
 
 ### Cell ratio at 1.8 V (200 samples each)
 
@@ -74,7 +74,7 @@ With the PDK's Vth mismatch, the read margin stays at mu/sigma of 20 or more dow
 
 Raising beta from 1 to 2 gains about 110 mV of nominal read SNM for 33% more total transistor width (relative to the beta = 1 cell). At low supply the effect is much smaller, because the access transistor is weak when VDD approaches its threshold.
 
-![Cell ratio](outputs/05_cell_ratio.png.png)
+![Cell ratio](05_cell_ratio.png)
 
 ### Mismatch severity
 To see where failure would begin, the PDK mismatch was multiplied by 1, 5 and 10 (150 samples each) and the multiplier at which mu/sigma falls to a target of 4.5 was interpolated:
@@ -87,14 +87,14 @@ To see where failure would begin, the PDK mismatch was multiplied by 1, 5 and 10
 
 These are interpolated from three points with modest sample sizes, so they are estimates. The target of 4.5 is a chosen design criterion, not a TSMC specification.
 
-![Mismatch severity](outputs/06_mismatch_severity.png.png)
+![Mismatch severity](06_mismatch_severity.png)
 
 ### Process corners (nominal devices, no mismatch)
 Across 5 corners x 3 supplies x 2 temperatures, the lowest read SNM is **264 mV at the sf corner, 1.62 V, 125 C**.
 
-![Corners](outputs/07_corner_read_snm.png.png)
+![Corners](07_corner_read_snm.png)
 
-![Low-VDD Monte Carlo butterflies](outputs/03_mc_butterflies_lowvdd.png)
+![Low-VDD Monte Carlo butterflies](03_mc_butterflies_lowvdd.png)
 *(mismatch drawn at 3x the PDK value for visibility)*
 
 ## Limitations
@@ -105,7 +105,7 @@ Across 5 corners x 3 supplies x 2 temperatures, the lowest read SNM is **264 mV 
 
 ## Reproduce
 1. Open `sram_snm_project.ipynb` in Google Colab (free) and run all cells (about 10 minutes). Set `FAST = True` in the settings cell for a quick trial.
-2. It installs ngspice, downloads only the two transistor model folders from the SkyWater PDK repository, runs the simulations and writes plots, CSV files and `results.json` to `outputs/`.
+2. It installs ngspice, downloads only the two transistor model folders from the SkyWater PDK repository, runs the simulations and writes the plots, CSV files and `results.json` that are included in this repository.
 
 ## Tools
 ngspice, SkyWater SKY130 PDK, Python (NumPy, SciPy, pandas, Matplotlib), Google Colab.
